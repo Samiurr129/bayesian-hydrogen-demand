@@ -1,0 +1,256 @@
+{
+  "data": "synthetic only; see bayesian_hydrogen/data.py for assumptions",
+  "n_station_days": 1080,
+  "mean_events_per_day": 9.998148148148148,
+  "mean_kg_per_day": 277.97284259259266,
+  "acceptance_rates": [
+    0.31375,
+    0.311375,
+    0.31725,
+    0.307875
+  ],
+  "posterior": [
+    {
+      "parameter": "intercept",
+      "posterior_mean": 2.1937704126569995,
+      "posterior_sd": 0.012656366685382413,
+      "ci_2.5": 2.1676411259053348,
+      "ci_97.5": 2.2182385412692165,
+      "r_hat": 1.0003395708484883,
+      "ess": 741.2042380982728
+    },
+    {
+      "parameter": "log_truck_flow_z",
+      "posterior_mean": 0.6062254225180069,
+      "posterior_sd": 0.010726703694327554,
+      "ci_2.5": 0.5854622824695868,
+      "ci_97.5": 0.627265355157118,
+      "r_hat": 1.0000145283570183,
+      "ess": 1959.2349142076348
+    },
+    {
+      "parameter": "weekend",
+      "posterior_mean": -0.39353187854873406,
+      "posterior_sd": 0.023919419699669004,
+      "ci_2.5": -0.4396983986452156,
+      "ci_97.5": -0.34627383513633114,
+      "r_hat": 1.0010523637027973,
+      "ess": 458.7355868361738
+    },
+    {
+      "parameter": "trend_per_month",
+      "posterior_mean": 0.14531769815727058,
+      "posterior_sd": 0.005674305940552129,
+      "ci_2.5": 0.13427110885551669,
+      "ci_97.5": 0.15658562071125084,
+      "r_hat": 1.000340291401227,
+      "ess": 1462.1089965886272
+    }
+  ],
+  "true_beta": [
+    2.2,
+    0.6,
+    -0.4,
+    0.15
+  ],
+  "scenarios": [
+    {
+      "scenario": "Low adoption",
+      "adoption_multiplier": 0.5,
+      "station": "Station A",
+      "mean_events_per_day": 3.8695,
+      "mean_kg_per_day": 107.83071938249131,
+      "kg_p5": 23.88913974574996,
+      "kg_p50": 98.58231681480021,
+      "kg_p95": 221.36583814433098,
+      "prob_exceeds_capacity": 0.0005
+    },
+    {
+      "scenario": "Low adoption",
+      "adoption_multiplier": 0.5,
+      "station": "Station B",
+      "mean_events_per_day": 8.059,
+      "mean_kg_per_day": 225.0395577407061,
+      "kg_p5": 89.39322942326548,
+      "kg_p50": 213.82891092340859,
+      "kg_p95": 411.93834955795666,
+      "prob_exceeds_capacity": 0.0125
+    },
+    {
+      "scenario": "Low adoption",
+      "adoption_multiplier": 0.5,
+      "station": "Station C",
+      "mean_events_per_day": 16.024,
+      "mean_kg_per_day": 451.30544872971274,
+      "kg_p5": 225.18949530531395,
+      "kg_p50": 427.4517910066369,
+      "kg_p95": 759.8302821883318,
+      "prob_exceeds_capacity": 0.3225
+    },
+    {
+      "scenario": "Low adoption",
+      "adoption_multiplier": 0.5,
+      "station": "Station D",
+      "mean_events_per_day": 12.4055,
+      "mean_kg_per_day": 347.77002039711095,
+      "kg_p5": 160.82794269907166,
+      "kg_p50": 329.24201395035413,
+      "kg_p95": 602.1996059440304,
+      "prob_exceeds_capacity": 0.1265
+    },
+    {
+      "scenario": "Low adoption",
+      "adoption_multiplier": 0.5,
+      "station": "Station E",
+      "mean_events_per_day": 6.286,
+      "mean_kg_per_day": 177.06281335575304,
+      "kg_p5": 60.98635806182647,
+      "kg_p50": 164.33784131296346,
+      "kg_p95": 331.7755041867281,
+      "prob_exceeds_capacity": 0.004
+    },
+    {
+      "scenario": "Low adoption",
+      "adoption_multiplier": 0.5,
+      "station": "Station F",
+      "mean_events_per_day": 2.8305,
+      "mean_kg_per_day": 79.16509835391157,
+      "kg_p5": 0.0,
+      "kg_p50": 69.82334415810925,
+      "kg_p95": 181.55338566447682,
+      "prob_exceeds_capacity": 0.0
+    },
+    {
+      "scenario": "Central adoption",
+      "adoption_multiplier": 1.0,
+      "station": "Station A",
+      "mean_events_per_day": 7.7425,
+      "mean_kg_per_day": 216.69989984472917,
+      "kg_p5": 84.75437381048862,
+      "kg_p50": 203.0077980847346,
+      "kg_p95": 399.06713392024346,
+      "prob_exceeds_capacity": 0.0145
+    },
+    {
+      "scenario": "Central adoption",
+      "adoption_multiplier": 1.0,
+      "station": "Station B",
+      "mean_events_per_day": 16.325,
+      "mean_kg_per_day": 454.09512069487965,
+      "kg_p5": 234.4614617855898,
+      "kg_p50": 431.6701284825339,
+      "kg_p95": 750.2791827330965,
+      "prob_exceeds_capacity": 0.334
+    },
+    {
+      "scenario": "Central adoption",
+      "adoption_multiplier": 1.0,
+      "station": "Station C",
+      "mean_events_per_day": 32.0465,
+      "mean_kg_per_day": 890.0347844188728,
+      "kg_p5": 504.0514375348551,
+      "kg_p50": 850.5469329731477,
+      "kg_p95": 1394.322517537899,
+      "prob_exceeds_capacity": 0.952
+    },
+    {
+      "scenario": "Central adoption",
+      "adoption_multiplier": 1.0,
+      "station": "Station D",
+      "mean_events_per_day": 24.896,
+      "mean_kg_per_day": 697.8317726598858,
+      "kg_p5": 382.7139125822554,
+      "kg_p50": 667.9258720187881,
+      "kg_p95": 1117.9754458220161,
+      "prob_exceeds_capacity": 0.806
+    },
+    {
+      "scenario": "Central adoption",
+      "adoption_multiplier": 1.0,
+      "station": "Station E",
+      "mean_events_per_day": 12.4455,
+      "mean_kg_per_day": 350.61981138071616,
+      "kg_p5": 170.29830578694543,
+      "kg_p50": 327.91968479905415,
+      "kg_p95": 608.1456572551663,
+      "prob_exceeds_capacity": 0.131
+    },
+    {
+      "scenario": "Central adoption",
+      "adoption_multiplier": 1.0,
+      "station": "Station F",
+      "mean_events_per_day": 5.7045,
+      "mean_kg_per_day": 157.81673080839224,
+      "kg_p5": 51.77432531009744,
+      "kg_p50": 145.06535591825525,
+      "kg_p95": 307.10442631355346,
+      "prob_exceeds_capacity": 0.002
+    },
+    {
+      "scenario": "High adoption",
+      "adoption_multiplier": 1.8,
+      "station": "Station A",
+      "mean_events_per_day": 13.9805,
+      "mean_kg_per_day": 389.9802904669002,
+      "kg_p5": 186.15899781066176,
+      "kg_p50": 373.1846502158945,
+      "kg_p95": 657.8614662363998,
+      "prob_exceeds_capacity": 0.1935
+    },
+    {
+      "scenario": "High adoption",
+      "adoption_multiplier": 1.8,
+      "station": "Station B",
+      "mean_events_per_day": 29.403,
+      "mean_kg_per_day": 823.8056303104734,
+      "kg_p5": 458.7340799836689,
+      "kg_p50": 801.1908200094254,
+      "kg_p95": 1279.1140747270754,
+      "prob_exceeds_capacity": 0.916
+    },
+    {
+      "scenario": "High adoption",
+      "adoption_multiplier": 1.8,
+      "station": "Station C",
+      "mean_events_per_day": 57.46,
+      "mean_kg_per_day": 1611.097891455864,
+      "kg_p5": 960.0576222680245,
+      "kg_p50": 1542.2216136008078,
+      "kg_p95": 2510.216020106512,
+      "prob_exceeds_capacity": 1.0
+    },
+    {
+      "scenario": "High adoption",
+      "adoption_multiplier": 1.8,
+      "station": "Station D",
+      "mean_events_per_day": 44.7365,
+      "mean_kg_per_day": 1245.6391191332477,
+      "kg_p5": 734.4816877694639,
+      "kg_p50": 1204.1933018351497,
+      "kg_p95": 1916.1722111695046,
+      "prob_exceeds_capacity": 0.999
+    },
+    {
+      "scenario": "High adoption",
+      "adoption_multiplier": 1.8,
+      "station": "Station E",
+      "mean_events_per_day": 22.536,
+      "mean_kg_per_day": 629.120469251248,
+      "kg_p5": 336.4362564136459,
+      "kg_p50": 601.9593813802762,
+      "kg_p95": 1009.0239913449923,
+      "prob_exceeds_capacity": 0.696
+    },
+    {
+      "scenario": "High adoption",
+      "adoption_multiplier": 1.8,
+      "station": "Station F",
+      "mean_events_per_day": 10.1585,
+      "mean_kg_per_day": 284.2716702056015,
+      "kg_p5": 125.35042408426011,
+      "kg_p50": 266.1977586504303,
+      "kg_p95": 499.3425904208329,
+      "prob_exceeds_capacity": 0.049
+    }
+  ]
+}
